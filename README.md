@@ -63,9 +63,12 @@ For the exclude-coinbase view, the measured storage payload is the serialized by
 
 provenance/SHA256SUMS lists the SHA-256 checksum of every package file except the checksum list itself. Run scripts/verify_integrity.py before the calculations. The verifier fails on changed, missing, or unlisted files. The source_manifest.json records checksums of the available source artifacts; it explicitly marks unavailable artifacts without inventing hashes.
 
-## Rights and reuse
+## Licenses and citation
 
-This repository is publicly available for scholarly verification at the author's direction. Public availability does not itself grant a software or data reuse license. The rights of the respective authors and other rights holders remain reserved unless they grant a separate license. See `RIGHTS_AND_REUSE.md`.
+- Python software in `scripts/` and `tests/` is licensed under the MIT License in `LICENSE`.
+- CSV files in `data/` are licensed under CC BY 4.0; see `data/LICENSE-CC-BY-4.0`.
+- The Zenodo metadata declares David Melo as the sole creator, with INAOE affiliation. `LICENSES.md` documents the scope of each license.
+- The repository includes `CITATION.cff` for citation metadata. Cite the version-specific Zenodo DOI after the v1.0.0 record is available.
 
 ## Known limitations and publication status
 
@@ -74,6 +77,6 @@ This repository is publicly available for scholarly verification at the author's
 3. The monthly results derive from existing Phase G exports and do not validate the extraction pipeline against raw blockchain data.
 4. The archived H1/E10 bootstrap results are documented, not rerun by this milestone.
 5. The compact derived CSVs and archived result references are included in this package for release at the author's direction. The original full Phase G/Phase I exports, Parquet chunks, block files, and original analysis scripts are not included.
-6. The public repository is https://github.com/jdom1824/bitcoin-throughput-storage-reproducibility. No DOI has been assigned.
+6. The public repository is https://github.com/jdom1824/bitcoin-throughput-storage-reproducibility. The release is tagged v1.0.0.
 
-The package is suitable for reviewer-style aggregate verification, but it is not a complete independent validation of Bitcoin history. Public release does not imply an open data or software license.
+The package is suitable for reviewer-style aggregate verification, but it is not a complete independent validation of Bitcoin history.

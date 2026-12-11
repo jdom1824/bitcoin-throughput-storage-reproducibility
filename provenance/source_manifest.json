@@ -1,7 +1,7 @@
 {
   "manifest_version": 1,
   "prepared_date": "2026-12-11",
-  "package_status": "Public initial release; no general reuse license assigned.",
+  "package_status": "v1.0.0 reproducibility release; Python code is MIT-licensed and bundled CSV data are CC BY 4.0.",
   "software": {
     "new_package_runtime": "Python 3.12.14",
     "dependencies": "Python standard library only",

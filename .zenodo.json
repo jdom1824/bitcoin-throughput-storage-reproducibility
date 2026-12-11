@@ -1,0 +1,23 @@
+{
+  "creators": [
+    {
+      "name": "Melo, David",
+      "affiliation": "Instituto Nacional de Astrofísica, Óptica y Electrónica (INAOE), Mexico"
+    }
+  ],
+  "title": "Bitcoin Throughput–Storage Imbalance: Reproducibility Package",
+  "version": "v1.0.0",
+  "description": "Research software and supporting datasets for reproducing the throughput–storage imbalance analysis and transaction-class decomposition. Python scripts are licensed under the MIT License; bundled CSV reproducibility data are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). See LICENSES.md.",
+  "keywords": [
+    "Bitcoin",
+    "blockchain scalability",
+    "transaction types",
+    "throughput",
+    "ledger growth",
+    "reproducibility"
+  ],
+  "access_right": "open",
+  "license": "mit",
+  "upload_type": "software",
+  "language": "eng"
+}

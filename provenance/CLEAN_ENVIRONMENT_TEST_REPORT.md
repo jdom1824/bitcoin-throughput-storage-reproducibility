@@ -36,4 +36,16 @@ Thus the manifest detects accidental or unrefreshed changes, while the analytica
 
 ## Limits
 
-This clean run does not establish independent provenance for the missing canonical block-hash index and does not reproduce the unavailable per-height Bitcoin Core v25 comparison. H1 and E10 bootstrap intervals are included as archived references but were not recalculated. Public redistribution is still conditional on author approval of the data and software terms.
+This clean run does not establish independent provenance for the missing canonical block-hash index and does not reproduce the unavailable per-height Bitcoin Core v25 comparison. H1 and E10 bootstrap intervals are included as archived references but were not recalculated. The author approved MIT licensing for Python software in `scripts/` and `tests/`, and CC BY 4.0 for CSV files in `data/`; see `LICENSES.md`.
+
+## v1.0.0 release-candidate recheck (2026-12-11)
+
+The current release-candidate tree, including its license and Zenodo metadata files, was copied to `/private/tmp/zenodo-v1-clean-copy-final-20261211` without `.git`, bytecode caches, or virtual environments. It was tested in a fresh Python 3.12.14 virtual environment outside the package, using offline installation from `requirements.txt` (no third-party dependencies).
+
+- SHA-256 verification passed for all 32 listed package files.
+- All reproduction commands completed successfully. The primary monthly result remained 65/107 (60.75%); the coinbase-excluded result remained 69/110 (62.73%).
+- All 10 unit tests passed.
+- The primary decomposition remained 25.404% composition, 72.534% within-class size, and 2.061% overhead; the maximum identity residual was 1.28 × 10⁻¹³ B/tx.
+- YAML/JSON parsing passed for `CITATION.cff`, `.zenodo.json`, and `provenance/source_manifest.json`; the citation metadata contains one creator, David Melo, and version `v1.0.0`.
+
+This validates the packaged aggregate calculations and metadata syntax. It does not rerun the historical block extraction, bootstrap procedures, or unavailable per-height Bitcoin Core comparisons described above.

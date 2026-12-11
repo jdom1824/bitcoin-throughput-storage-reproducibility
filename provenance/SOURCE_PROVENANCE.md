@@ -49,4 +49,4 @@ The Phase G aggregate summary records finalizer version 1.1.0. The original extr
 
 ## Public availability and licensing
 
-The compact derived monthly CSVs and archived result references are included in the public repository at the author's direction. The original Phase G/Phase I aggregate exports, raw Parquet and block data, original analysis scripts, and manuscript source are not included. Public availability does not grant a general software or data reuse license; rights remain with their respective holders unless a separate license is granted. See `RIGHTS_AND_REUSE.md`.
+The compact derived monthly CSVs and archived result references are included in the public repository at the author's direction. The original Phase G/Phase I aggregate exports, raw Parquet and block data, original analysis scripts, and manuscript source are not included. David Melo is the sole creator and rights holder for the code and derived data in this package. Python software in `scripts/` and `tests/` is MIT-licensed; CSV files in `data/` are CC BY 4.0. See `LICENSES.md`, `LICENSE`, `data/LICENSE-CC-BY-4.0`, and `RIGHTS_AND_REUSE.md`.

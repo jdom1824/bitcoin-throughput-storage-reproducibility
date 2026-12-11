@@ -8,12 +8,12 @@ The GitHub Actions workflow uses only the checked-out package data and the stand
 
 ## Rights and license status
 
-- The author directed the public release of this compact package on 2026-12-11.
-- No general software or data reuse license is granted by this release. The draft MIT placeholder was removed rather than represented as an approved license.
+- David Melo confirmed sole creator and rights-holder status for the code, scripts, and derived data in this package.
+- Python software in `scripts/` and `tests/` is licensed under MIT; bundled CSV files in `data/` are licensed under CC BY 4.0.
+- `CITATION.cff` and `.zenodo.json` identify David Melo as the sole creator and include the INAOE affiliation.
 - The released CSVs are compact derived aggregates and archived result references. The original Phase G/Phase I exports, original analysis scripts, Parquet chunks, raw block files, and manuscript source are not included.
-- `RIGHTS_AND_REUSE.md` records that all rights remain with their respective rights holders unless a separate license is granted.
-- The Citation File Format metadata records the repository and release date; no DOI has been assigned.
+- The release and DOI are created only after the package files and metadata are validated.
 
 ## Publication record
 
-The author directed the public release of this package on 2026-12-11. The public repository is https://github.com/jdom1824/bitcoin-throughput-storage-reproducibility. The unavailable canonical index and Bitcoin Core per-height sample records remain documented reproducibility limitations; they are not presented as independently verified evidence in this package.
+The public repository is https://github.com/jdom1824/bitcoin-throughput-storage-reproducibility. The unavailable canonical index and Bitcoin Core per-height sample records remain documented reproducibility limitations; they are not presented as independently verified evidence in this package.
