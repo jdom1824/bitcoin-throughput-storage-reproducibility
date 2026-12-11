@@ -1,0 +1,220 @@
+{
+  "manifest_version": 1,
+  "prepared_date": "2026-12-11",
+  "package_status": "Public initial release; no general reuse license assigned.",
+  "software": {
+    "new_package_runtime": "Python 3.12.14",
+    "dependencies": "Python standard library only",
+    "phase_g_recorded_finalizer": "1.1.0",
+    "historical_extractor_commit": "not recorded in the accessible source manifest"
+  },
+  "source_artifacts": [
+    {
+      "artifact": "monthly_metrics.csv",
+      "phase": "Phase G",
+      "source_location": "phase_g/results/phase-g-four-20261203/aggregates-v3/monthly_metrics.csv",
+      "sha256": "1bc8781760fc108a9efeab9533cfae2299ec0cb8515bf3b37bba701242c504ae",
+      "software_version": "Phase G aggregate finalizer 1.1.0 is recorded in the companion summary",
+      "transformation": "Filtered to 189 complete UTC months; retained include/exclude views; exclude-view storage payload set to non-coinbase serialized transaction bytes with zero overhead.",
+      "public_availability": "Original Phase G export not redistributed; transformed complete-month aggregates are included in the public repository."
+    },
+    {
+      "artifact": "merged_daily_tx_categories.csv",
+      "phase": "Phase G",
+      "source_location": "phase_g/results/phase-g-four-20261203/aggregates-v3/merged_daily_tx_categories.csv",
+      "sha256": "eab1f2c46217336994c375cd38d0bb054406a08eaec80ff9bb8e9829f68cde50",
+      "software_version": "Phase G aggregate export; exact extractor commit/runtime not recorded",
+      "transformation": "Selected all_outputs and payment_only rows; grouped UTC daily category totals by calendar month, coinbase view, and class.",
+      "public_availability": "Original Phase G daily export not redistributed; its monthly class aggregation is included in the public repository."
+    },
+    {
+      "artifact": "FINALIZED_VALIDATION.json",
+      "phase": "Phase G",
+      "source_location": "phase_g/results/phase-g-four-20261203/FINALIZED_VALIDATION.json",
+      "sha256": "56e1338f7b0d389d81fedb3433b42dc811872e4bcb57c0882d216bab1955f908",
+      "software_version": "Phase G finalization record",
+      "transformation": "Inspected as a prior validation summary; not included in the package and not treated as a substitute for missing source evidence.",
+      "public_availability": "Not included; inspected as a local prior validation record only."
+    },
+    {
+      "artifact": "summary.json",
+      "phase": "Phase G",
+      "source_location": "phase_g/results/phase-g-four-20261203/aggregates-v3/summary.json",
+      "sha256": "a2207e73139bba0ae1892ee01663cc12832b9813b771b387ed64e861da65802f",
+      "software_version": "Records aggregate finalizer 1.1.0",
+      "transformation": "Inspected for aggregate definitions, source hashes, and prior validation claims; not included in the package.",
+      "public_availability": "Not included; inspected as a local provenance record only."
+    },
+    {
+      "artifact": "finalize_aggregates.py",
+      "phase": "Phase G",
+      "source_location": "phase_g/scripts/finalize_aggregates.py",
+      "sha256": "e6b2e1101348c6f9ac4e07bd24f5c2de5d83eee83d0b43f3c638d1ce762c2016",
+      "software_version": "Python source; historical runtime not recorded",
+      "transformation": "Inspected for Phase G finalization provenance; not copied or executed during J13-A.",
+      "public_availability": "Not included; inspected locally for provenance only."
+    },
+    {
+      "artifact": "phase_g_aggregate.rs",
+      "phase": "Phase G",
+      "source_location": "phase_g/src/phase_g_aggregate.rs",
+      "sha256": "eb45628583f26107b407001903e6da345ff54c3afba2b945c56621edbb6e6348",
+      "software_version": "Rust source; historical build/runtime details not fully recorded",
+      "transformation": "Inspected as part of the aggregate pipeline provenance; not copied or rerun during J13-A.",
+      "public_availability": "Not included; inspected locally for provenance only."
+    },
+    {
+      "artifact": "E8_intensity_summary.csv",
+      "phase": "Phase I",
+      "source_location": "phase_i/results/tables/E8_intensity_summary.csv",
+      "sha256": "49779ce6c8b3d407bd35295acdb5039564401d5e9cf0899882ef6e444225759a",
+      "software_version": "Original execution runtime not recorded",
+      "transformation": "Copied as an archived H1 output reference; not used to calculate the packaged monthly counts.",
+      "public_availability": "Archived result reference copied to data/h1_intensity_summary_reference.csv in the public repository."
+    },
+    {
+      "artifact": "E12_alpha_bootstrap_length_sensitivity.csv",
+      "phase": "Phase I",
+      "source_location": "phase_i/results/tables/E12_alpha_bootstrap_length_sensitivity.csv",
+      "sha256": "8754361cdd0039b3a97d7476556c0bc2ad3c22fe7b3884d90c8626625e030b64",
+      "software_version": "Original execution runtime not recorded",
+      "transformation": "Copied as an archived H1 sensitivity output reference; bootstrap not rerun.",
+      "public_availability": "Archived result reference copied to data/h1_bootstrap_reference.csv in the public repository."
+    },
+    {
+      "artifact": "E10_bootstrap_summary.csv",
+      "phase": "Phase I",
+      "source_location": "phase_i/results/tables/E10_bootstrap_summary.csv",
+      "sha256": "11ef97e5a780f31b06915e451e7bb0d8fc81e2513ce42ac6b1ed4384075f9b59",
+      "software_version": "Original execution runtime not recorded",
+      "transformation": "Statistic labels semantically mapped in the package output with source_statistic retained; estimates and intervals are unchanged and the bootstrap was not rerun.",
+      "public_availability": "A semantically relabeled result reference is included in data/e10_bootstrap_reference.csv; the original source file is not redistributed."
+    },
+    {
+      "artifact": "E10_E11_MANIFEST.json",
+      "phase": "Phase I",
+      "source_location": "phase_i/results/tables/E10_E11_MANIFEST.json",
+      "sha256": "af39f28fafebc85726f4fa8150723e10c28ffd1da137953cb7454c4029bbaeef",
+      "software_version": "Source script hash recorded in the manifest; historical Python runtime not recorded",
+      "transformation": "Inspected for input/output provenance, bootstrap settings, and rare-class threshold.",
+      "public_availability": "Not included; inspected locally for statistical provenance only."
+    },
+    {
+      "artifact": "e10_e11_composition_tradeoff.py",
+      "phase": "Phase I",
+      "source_location": "phase_i/scripts/e10_e11_composition_tradeoff.py",
+      "sha256": "999b12790a18adf8de75542fb63099506b6742ed56f6940b8c9f82f4126c70b5",
+      "software_version": "Python source; historical runtime not recorded",
+      "transformation": "Inspected but not copied as the package implementation; new scripts independently recalculate aggregate midpoint identities.",
+      "public_availability": "Not included; inspected locally for statistical provenance only."
+    },
+    {
+      "artifact": "HYPOTHESES_AND_TEST_PROTOCOL.md",
+      "phase": "Phase I",
+      "source_location": "phase_i/reports/HYPOTHESES_AND_TEST_PROTOCOL.md",
+      "sha256": "f76e13b9bb5391723ebff3d04567f2001518d07d98edad3518ce89a68f1d1229",
+      "software_version": "Documented protocol version 1.0",
+      "transformation": "Read for statistical settings; a concise reproducibility summary is provided separately in this package.",
+      "public_availability": "Not included; inspected locally for statistical provenance only."
+    },
+    {
+      "artifact": "verify_historical_cases.py",
+      "phase": "J7",
+      "source_location": "phase_j/section_v_audit_j7/verify_historical_cases.py",
+      "sha256": "2cee0c6625d8c8f51f0b9952c0aca194bee7ccb6159fb32964c46c4834d2050d",
+      "software_version": "Python source; historical runtime not recorded",
+      "transformation": "Inspected for case selection and formula reconciliation; its Phase I outputs are comparison records, not inputs to the new calculations.",
+      "public_availability": "Not included; inspected locally for comparison only."
+    },
+    {
+      "artifact": "MARCH_APRIL_2024_CLASS_CONTRIBUTIONS.csv",
+      "phase": "J7",
+      "source_location": "phase_j/section_v_audit_j7/MARCH_APRIL_2024_CLASS_CONTRIBUTIONS.csv",
+      "sha256": "05ddd357337e6337f23aa77fe3da81990e08c86e517a2999642accc3d47ef653",
+      "software_version": "Derived J7 result; original runtime not recorded",
+      "transformation": "Compared with a fresh calculation from the packaged Phase G monthly class aggregates; not used as an input.",
+      "public_availability": "Not included; used only for a preparation-time consistency comparison against the package-derived contribution table."
+    },
+    {
+      "artifact": "HISTORICAL_CASE_SOURCE_RECORDS.csv",
+      "phase": "J7",
+      "source_location": "phase_j/section_v_audit_j7/HISTORICAL_CASE_SOURCE_RECORDS.csv",
+      "sha256": "a956897a22823ed1a9f038f6882da35bfa1073d3ddec40ba3a2baa1fb5c4cbb7",
+      "software_version": "Derived J7 result; original runtime not recorded",
+      "transformation": "Used only for a preparation-time consistency comparison; not used to select or calculate package historical cases.",
+      "public_availability": "Not included; used only for a preparation-time consistency comparison."
+    },
+    {
+      "artifact": "TABLE8_INDEPENDENT_VERIFICATION.csv",
+      "phase": "J7",
+      "source_location": "phase_j/section_v_audit_j7/TABLE8_INDEPENDENT_VERIFICATION.csv",
+      "sha256": "56309161a91e3f01ae5c8d7b794a540b7b7e7500408bffb9a4017f41fb290dac",
+      "software_version": "Derived J7 output; original runtime not recorded",
+      "transformation": "Inspected as a comparison record; the new package recomputes Table 8 cases from included monthly aggregates.",
+      "public_availability": "Not included; used only as a comparison record; the packaged script recalculates the cases."
+    },
+    {
+      "artifact": "canonical_block_hashes_0_870400.csv",
+      "phase": "Phase G validation",
+      "source_location": "Referenced in an archived validation summary, but the file is not present in the accessible local tree.",
+      "sha256": null,
+      "software_version": "Unknown",
+      "transformation": "No checksum or independent-origin claim was inferred. The package does not reproduce this full-chain hash check.",
+      "public_availability": "Unavailable for inspection; unresolved."
+    },
+    {
+      "artifact": "Bitcoin Core v25 per-height comparison records",
+      "phase": "J7 validation",
+      "source_location": "No per-height comparison file or exact height list was found in the accessible local tree; only summary prose is available.",
+      "sha256": null,
+      "software_version": "Bitcoin Core v25 is reported; exact local build and RPC transcript not available.",
+      "transformation": "Not reconstructed. The reported sample totals are not represented as independently reproduced by this package.",
+      "public_availability": "Unavailable for inspection; unresolved."
+    }
+  ],
+  "package_data": [
+    {
+      "path": "data/monthly_aggregates.csv",
+      "source_artifact": "Phase G monthly_metrics.csv",
+      "transformation": "Complete-month filter and view-specific B/Q/overhead mapping described in SOURCE_PROVENANCE.md.",
+      "sha256": "70404ba338d1b6bb88e58d8b189ed0ce0446a5f5512c981aba822dd797160dff"
+    },
+    {
+      "path": "data/monthly_class_aggregates.csv",
+      "source_artifact": "Phase G merged_daily_tx_categories.csv",
+      "transformation": "UTC daily to monthly rollup for all_outputs and payment_only categories.",
+      "sha256": "c62cec951fd63b5744b7ba1abe21c5472287b6308cca51ce4a9776ac6d647397"
+    },
+    {
+      "path": "data/historical_cases.csv",
+      "source_artifact": "Packaged monthly aggregates and class aggregates",
+      "transformation": "Generated by reproduce_historical_cases.py; reference output, not calculation input.",
+      "sha256": "41f6641e8b646b52208daa2e35f03f6648670034463f66fc2eb7ccec20cd1a0b"
+    },
+    {
+      "path": "data/march_april_2024_class_contributions.csv",
+      "source_artifact": "Packaged monthly class aggregates",
+      "transformation": "Generated by reproduce_historical_cases.py and cross-checked against J7 output.",
+      "sha256": "f1ecce4a1926a1e107550bf84d75fdd4e7b986fce7defc59d992a44fc08b9ecb"
+    },
+    {
+      "path": "data/h1_intensity_summary_reference.csv",
+      "source_artifact": "Phase I E8_intensity_summary.csv",
+      "transformation": "Copied as archived output reference.",
+      "sha256": "49779ce6c8b3d407bd35295acdb5039564401d5e9cf0899882ef6e444225759a"
+    },
+    {
+      "path": "data/h1_bootstrap_reference.csv",
+      "source_artifact": "Phase I E12_alpha_bootstrap_length_sensitivity.csv",
+      "transformation": "Copied as archived sensitivity output reference.",
+      "sha256": "8754361cdd0039b3a97d7476556c0bc2ad3c22fe7b3884d90c8626625e030b64"
+    },
+    {
+      "path": "data/e10_bootstrap_reference.csv",
+      "source_artifact": "Phase I E10_bootstrap_summary.csv",
+      "transformation": "Corrected semantic statistic labels with source_statistic retained; no estimates or intervals recalculated.",
+      "sha256": "18772e7838246a1018a30740ea770c8ba4221038c8d37a3447d4830347a41cc3"
+    }
+  ],
+  "repository_url": "https://github.com/jdom1824/bitcoin-throughput-storage-reproducibility"
+}

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript when using this reproducibility package."
+title: "Reproducibility package for Bitcoin throughput–storage imbalance analysis"
+version: "0.1.0"
+authors:
+  - family-names: Melo
+    given-names: David
+  - family-names: Pomares-Hernández
+    given-names: Saul E.
+  - family-names: Rodríguez-Henríquez
+    given-names: Lil María
+  - family-names: Pérez-Sansalvador
+    given-names: Julio César
+keywords:
+  - Bitcoin
+  - blockchain
+  - transaction throughput
+  - serialized storage
+  - reproducibility
+version: "0.1.0"
+date-released: "2026-12-11"
+repository-code: "https://github.com/jdom1824/bitcoin-throughput-storage-reproducibility"

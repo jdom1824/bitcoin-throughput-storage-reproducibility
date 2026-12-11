@@ -1,0 +1,28 @@
+name: Aggregate reproducibility
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out package
+        uses: actions/checkout@v4
+      - name: Set up pinned Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12.14"
+      - name: Install declared dependencies
+        run: python -m pip install --no-index --no-deps -r requirements.txt
+      - name: Verify package integrity
+        run: python scripts/verify_integrity.py
+      - name: Reproduce monthly imbalance counts
+        run: python scripts/reproduce_imbalance.py
+      - name: Reproduce decomposition summaries
+        run: python scripts/reproduce_decomposition.py
+      - name: Reproduce historical cases
+        run: python scripts/reproduce_historical_cases.py
+      - name: Run test suite
+        run: python -m unittest discover -s tests -v
